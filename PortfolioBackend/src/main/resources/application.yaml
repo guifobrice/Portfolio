@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: portfoliobackend
+
+  datasource:
+    url: jdbc:postgresql://dpg-d6cg0lfpm1nc73cacb2g-a.oregon-postgres.render.com:5432/portfoliodb_niyk
+    username: admin
+    password: dkbtX6pjDhUw6qP22kAA9PD9IWTwCUmi
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  kafka:
+    bootstrap-servers: kafka:9092
+
+  mail:
+    host: smtp.sendgrid.net
+    port: 587
+    username: apikey
+    password: ${SENDGRID_API_KEY}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+      mail.smtp.starttls.required: true
+
+logging:
+  level:
+    org.eclipse.angus.mail: DEBUG
+    jakarta.mail: DEBUG
