@@ -1,8 +1,10 @@
+version: '3.8'
+
 services:
 
   app:
     build: .
-    container_name: portfoliobackend
+    container_name: portfolio
     ports:
       - "8080:8080"
     depends_on:
